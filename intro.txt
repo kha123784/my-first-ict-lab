@@ -1,3 +1,6 @@
-
+#My-First-ICT-Lab
 I am  learning git and github.
 This is my first repository.
+- item 1
+- item 2
+- item 3
